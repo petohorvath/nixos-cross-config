@@ -12,6 +12,7 @@
 
 ### Changed
 
+- Isolate `nix-unit` and `treefmt-nix` in `dev/_inputs/flake.nix` through `partitions.dev.extraInputsFlake` so consumers no longer lock or fetch development inputs.
 - **Breaking:** require each node's `crossConfig.name` to be a key of its own `crossConfig.nodeConfigurations`. Its assertions fail otherwise.
 - **Breaking:** fail assertions when nodes disagree on shared settings, instead of dropping contributions silently. A node with allowed paths compares the identity, normalized paths, and collection names of every node in its collection with its own; a node without paths compares only the receivers it targets. A contribution to a collection entry that does not import the module now fails the sender's assertions. Such entries remain allowed otherwise.
 - **Breaking:** rename `crossConfig.nodeCollection` to `crossConfig.nodeConfigurations` at NixOS and flake-parts scope.
