@@ -6,14 +6,8 @@ Validate changes by running the root formatter and flake checks exactly as the [
 
 ## Agent skills
 
-### Issue tracker
+Shared agent workflow conventions live in `../meta/docs/agents/` in the devnix-labs workspace (`issue-tracker.md`, `triage-labels.md`, `domain.md`). Repository-specific settings:
 
-Issues are tracked in GitHub Issues for `petohorvath/nixos-cross-config`. See `docs/agents/issue-tracker.md` before issue operations.
-
-### Triage labels
-
-The five default triage labels are used. See `docs/agents/triage-labels.md` before triage.
-
-### Domain docs
-
-Single-context layout: root `GLOSSARY.md` and `docs/adr/`. See `docs/agents/domain.md` before exploring the repo.
+- **Issue tracker**: GitHub Issues for `petohorvath/nixos-cross-config`; PRs as a request surface: no.
+- **Triage labels**: the five default triage roles (`needs-triage`, `needs-info`, `ready-for-agent`, `ready-for-human`, `wontfix`).
+- **Domain docs**: single-context layout with root `GLOSSARY.md` and `docs/adr/`.
